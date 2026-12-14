@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="goldGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bgGradM)"/>
+  <rect x="76" y="76" width="360" height="360" rx="76" fill="none" stroke="url(#goldGradM)" stroke-width="12"/>
+  <path d="M196 184 C196 140, 316 140, 316 184" fill="none" stroke="url(#goldGradM)" stroke-linecap="round" stroke-width="16"/>
+  <text x="256" y="294" text-anchor="middle" fill="url(#goldGradM)" font-family="Arial, Helvetica, sans-serif" font-size="102" font-weight="900" letter-spacing="3">EWR</text>
+  <text x="256" y="360" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="8">FASHION</text>
+</svg>

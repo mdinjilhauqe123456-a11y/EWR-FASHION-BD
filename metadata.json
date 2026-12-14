@@ -1,0 +1,6 @@
+{
+  "name": "EWR FASHION BD",
+  "description": "সেরা মানের ফ্যাশন ও লাইফস্টাইল কালেকশন — সারাদেশে দ্রুত ক্যাশ অন ডেলিভারি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
